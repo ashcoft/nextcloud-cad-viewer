@@ -135,11 +135,13 @@ jobs:
 
       - name: Commit changes if triggered by command
         if: steps.check-changes.outputs.changed == 'true' && inputs.command != ''
+        env:
+          INPUT_PATH: ${{ inputs.path }}
         run: |
           git config --local user.email 'nextcloud-command@users.noreply.github.com'
           git config --local user.name 'nextcloud-command'
           
-          git add ".${{ inputs.path }}"
+          git add ".$INPUT_PATH"
 
       - name: Push changes if triggered by command
         if: steps.check-changes.outputs.changed == 'true' && inputs.command != ''
