@@ -1,26 +1,33 @@
 /// <reference types="jest" />
 /**
- * The mlightcad viewer packages ship as one family: cad-viewer declares its
- * siblings (cad-simple-viewer, the plugins, three-renderer) as exact peers, so a
- * lockfile that resolves cad-viewer 1.7.8 next to cad-simple-viewer 1.8.0 runs
- * the 1.7.8 viewer on 1.8.0 children. #1781 did exactly that, because Renovate
- * bumped the plugin pins while cad-viewer had no 1.8.x release, and webpack
- * failed on a missing @mlightcad/three-renderer and on data-model exports that
- * only 1.8.0 code uses.
+ * cad-viewer declares the rest of the mlightcad viewer family as exact peers
+ * (cad-simple-viewer, the plugins, three-renderer), so a lockfile that resolves
+ * cad-viewer 1.7.8 next to cad-simple-viewer 1.8.0 runs the viewer on children it
+ * never declares support for: the build fails on the missing renderer and on
+ * data-model exports only the newer code uses. renovate.json holds the family
+ * below 1.8.0; this guard covers manual bumps and the ranged siblings
+ * (cad-simple-viewer ^1.5.8, cad-agent-plugin ^1.7.4) that float on their own.
  *
- * Renovate is held at 1.7.x by renovate.json; this guard covers the manual bump
- * and any ranged sibling (cad-simple-viewer is ^1.5.8, cad-agent-plugin ^1.7.4)
- * that floats ahead. Read as text, as the other config guards do.
+ * Read as text, as the other config guards do.
  */
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
-const lockfile = readFileSync(resolve(__dirname, '../../pnpm-lock.yaml'), 'utf8')
+const LOCKFILE = readFileSync(resolve(__dirname, '../../pnpm-lock.yaml'), 'utf8')
 
-/** Package keys look like `  '@mlightcad/cad-viewer@1.7.8':`, peers and all. */
-const FAMILY_KEY = /^ {2}'@mlightcad\/(cad-[a-z0-9-]+)@(\d+\.\d+\.\d+)/
+/**
+ * Package keys look like `  '@mlightcad/cad-viewer@1.7.8':` or, once peers are
+ * resolved, `  '@mlightcad/cad-simple-viewer@1.7.8(@mlightcad/data-model@1.16.3)':`.
+ * The version ends where the peer suffix starts, and a prerelease suffix is part
+ * of it rather than of the release it precedes.
+ */
+const FAMILY_KEY =
+  /^ {2}'@mlightcad\/(cad-[a-z0-9-]+|three-renderer|pdf-renderer)@(\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?)/
 
-function resolvedFamily(): Map<string, Set<string>> {
+/** Members the viewer cannot build without. */
+const REQUIRED = ['cad-viewer', 'cad-simple-viewer', 'three-renderer', 'pdf-renderer']
+
+function resolvedFamily(lockfile: string): Map<string, Set<string>> {
   const family: Map<string, Set<string>> = new Map()
 
   for (const line of lockfile.split('\n')) {
@@ -36,20 +43,49 @@ function resolvedFamily(): Map<string, Set<string>> {
   return family
 }
 
-describe('mlightcad viewer family', () => {
-  const family = resolvedFamily()
-  const viewerVersions = [...(family.get('cad-viewer') ?? [])]
+/** Every member that does not resolve the version cad-viewer resolves. */
+function mismatches(family: Map<string, Set<string>>): string[] {
+  const [viewer] = [...(family.get('cad-viewer') ?? [])]
 
-  it('resolves cad-viewer', () => {
-    expect(viewerVersions).toHaveLength(1)
+  return [...family]
+    .filter(([, versions]) => [...versions].some((version) => version !== viewer))
+    .map(([name, versions]) => `${name}: ${[...versions].join(', ')} (cad-viewer ${viewer})`)
+}
+
+describe('resolvedFamily', () => {
+  it('drops the peer suffix but keeps a prerelease suffix', () => {
+    const family = resolvedFamily(
+      [
+        "  '@mlightcad/cad-simple-viewer@1.7.8(@mlightcad/data-model@1.16.3)': {}",
+        "  '@mlightcad/cad-simple-viewer@1.7.8-preview.6(@mlightcad/data-model@1.16.3)': {}",
+      ].join('\n'),
+    )
+
+    expect([...(family.get('cad-simple-viewer') ?? [])]).toEqual(['1.7.8', '1.7.8-preview.6'])
   })
 
-  it('resolves every cad-* sibling at the version cad-viewer resolves', () => {
-    const [viewer] = viewerVersions
-    const mismatched = [...family]
-      .filter(([, versions]) => [...versions].some((version) => version !== viewer))
-      .map(([name, versions]) => `${name}: ${[...versions].join(', ')} (cad-viewer ${viewer})`)
+  it('reports a prerelease resolved next to the release it precedes', () => {
+    const family = resolvedFamily(
+      [
+        "  '@mlightcad/cad-viewer@1.7.8': {}",
+        "  '@mlightcad/cad-simple-viewer@1.7.8-preview.6': {}",
+      ].join('\n'),
+    )
 
-    expect(mismatched).toEqual([])
+    expect(mismatches(family)).toEqual([
+      'cad-simple-viewer: 1.7.8-preview.6 (cad-viewer 1.7.8)',
+    ])
+  })
+})
+
+describe('mlightcad viewer family', () => {
+  const family = resolvedFamily(LOCKFILE)
+
+  it.each(REQUIRED)('resolves %s', (name) => {
+    expect(family.has(name)).toBe(true)
+  })
+
+  it('resolves every member at the version cad-viewer resolves', () => {
+    expect(mismatches(family)).toEqual([])
   })
 })
