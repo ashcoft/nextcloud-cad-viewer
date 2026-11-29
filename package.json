@@ -4,7 +4,7 @@
   "private": true,
   "description": "Nextcloud app for DWG/DXF viewer integration",
   "packageManager": "pnpm@12.23.0",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "author": "CAD Viewer Contributors",
   "repository": "https://github.com/ashcoft/nextcloud-cad-viewer",
   "publishConfig": {

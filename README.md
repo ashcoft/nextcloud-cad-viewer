@@ -1,6 +1,6 @@
 # Nextcloud CAD Viewer
 [![Latest Release](https://img.shields.io/github/v/release/ashcoft/nextcloud-cad-viewer)](https://github.com/ashcoft/nextcloud-cad-viewer/releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Nextcloud Version](https://img.shields.io/badge/Nextcloud-34-blue)](https://nextcloud.com)
 [![PHP Version](https://img.shields.io/badge/PHP-8.4-purple)](https://php.net)
 
@@ -319,12 +319,15 @@ For compatibility testing procedures, see [COMPATIBILITY.md](docs/COMPATIBILITY.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the GNU Affero General Public License, version 3
+or later - see the [LICENSE](LICENSE) file for details.
 
 Bundled third-party components keep their own licenses, which are listed in
-[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). In particular the bundled
-`@nextcloud/files` library is AGPL-3.0-or-later (its license text ships as
-`COPYING.txt`); that is compatible with this app's MIT license.
+[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). The `@nextcloud/files`
+library is AGPL-3.0-or-later, like this app, and its license text ships as
+`COPYING.txt`. The workflows taken from the Nextcloud organization template
+repository, and `AI_POLICY.md` which adapts Nextcloud's own policy, stay MIT as
+their SPDX headers record.
 
 ## 🤝 Contributing
 

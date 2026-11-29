@@ -22,7 +22,7 @@
 
 Tested and compatible with Nextcloud 34-35. See the [project README](https://github.com/ashcoft/nextcloud-cad-viewer#readme) for requirements, installation, and usage.]]></description>
   <version>1.29.1</version>
-  <licence>MIT</licence>
+  <licence>AGPL-3.0-or-later</licence>
   <author mail="dony@dony.me">CAD Viewer Contributors</author>
   <namespace>CadViewer</namespace>
   <types>

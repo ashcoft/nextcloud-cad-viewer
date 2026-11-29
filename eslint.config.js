@@ -5,7 +5,7 @@ const tseslint = require('typescript-eslint');
 
 /**
  * SPDX-FileCopyrightText: 2025 CAD Viewer Contributors
- * SPDX-License-Identifier: MIT
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 module.exports = tseslint.config(
   js.configs.recommended,

@@ -1,6 +1,6 @@
 /**
  * SPDX-FileCopyrightText: 2024 CAD Viewer Contributors
- * SPDX-License-Identifier: MIT
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 export interface LoadResponse {
