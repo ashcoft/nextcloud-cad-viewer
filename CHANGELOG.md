@@ -1,3 +1,16 @@
+# [2.0.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.29.1...v2.0.0) (2026-11-29)
+
+* feat!: relicense the app under AGPL-3.0-or-later ([08e47dd](https://github.com/ashcoft/nextcloud-cad-viewer/commit/08e47dd72b88d18a4e225e3f8aee7d910c89c6c4))
+
+### Bug Fixes
+
+* **docs:** quote the licence value the manifest actually declares ([4991781](https://github.com/ashcoft/nextcloud-cad-viewer/commit/49917813895d5c2612abe10cc428a41fe007d604))
+
+### BREAKING CHANGES
+
+* the app is no longer MIT. Downstream redistributors must comply
+  with AGPL-3.0-or-later, including its section 13 network clause.
+
 ## [1.29.1](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.29.0...v1.29.1) (2026-11-29)
 
 ### Bug Fixes
