@@ -1,3 +1,9 @@
+# [2.1.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.0.0...v2.1.0) (2026-11-29)
+
+### Bug Fixes
+
+* **deps:** Fix pnpm audit ([4d0190b](https://github.com/ashcoft/nextcloud-cad-viewer/commit/4d0190b4ebaafe57c61fcca13eca61bb794238ce))
+
 # [2.0.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.29.1...v2.0.0) (2026-11-29)
 
 * feat!: relicense the app under AGPL-3.0-or-later ([08e47dd](https://github.com/ashcoft/nextcloud-cad-viewer/commit/08e47dd72b88d18a4e225e3f8aee7d910c89c6c4))
