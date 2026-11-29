@@ -25,8 +25,8 @@ Corresponding source offer
 The complete corresponding source code for the GPL-3.0 component is available
 from:
 
-  - https://github.com/mlightcad/realdwg-web (the `libredwg-converter` package;
-    see the tag matching version 3.15.14)
+  - https://github.com/mlightcad/realdwg-web (the `libredwg-converter` package,
+    version 3.16.3 as shipped by this app)
   - https://www.gnu.org/software/libredwg/
 
 To request a copy of the corresponding source on physical media, contact the
@@ -54,7 +54,7 @@ package for the full license text.
 --------------------
 
 This app is licensed under the **GNU Affero General Public License, version 3 or
-later**: `LICENSE` and `COPYING.txt`, `<licence>agpl</licence>` in
+later**: `LICENSE` and `COPYING.txt`, `<licence>AGPL-3.0-or-later</licence>` in
 `appinfo/info.xml`, `"license": "AGPL-3.0-or-later"` in `package.json` and
 `composer.json`, and the SPDX headers in the sources.
 
