@@ -1,3 +1,10 @@
+## [1.29.1](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.29.0...v1.29.1) (2026-11-29)
+
+### Bug Fixes
+
+* **ci:** pass comment arguments and pr_number through env, and guard the rule ([082031a](https://github.com/ashcoft/nextcloud-cad-viewer/commit/082031a920f06395ade2ae81d6cd68b0b5f8f44a))
+* **security:** autofix Template Injection in GitHub Workflows Action ([5dc6a59](https://github.com/ashcoft/nextcloud-cad-viewer/commit/5dc6a594151770656a666e589a2db849f9bb3b8c))
+
 # [1.29.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v1.28.0...v1.29.0) (2026-11-27)
 
 ### Bug Fixes
