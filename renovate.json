@@ -50,6 +50,18 @@
         "vue"
       ],
       "enabled": false
+    },
+    {
+      "description": "Hold the mlightcad viewer family at 1.7.x. cad-viewer declares its siblings (cad-simple-viewer, the plugins, three-renderer) as exact peers, and no 1.8.x cad-viewer exists, so bumping the siblings alone resolves the 1.7.8 viewer against 1.8.0 children: the build then fails on a missing three-renderer and on data-model exports the 1.8.0 code expects (#1781). cad-simple-viewer (^1.5.8) and cad-agent-plugin (^1.7.4) are ranged, so they would float to 1.8.0 on their own. Remove this rule when @mlightcad/cad-viewer 1.8.0 is published, and bump the family in one PR.",
+      "matchPackageNames": [
+        "@mlightcad/cad-agent-plugin",
+        "@mlightcad/cad-html-plugin",
+        "@mlightcad/cad-pdf-plugin",
+        "@mlightcad/cad-simple-viewer",
+        "@mlightcad/cad-svg-plugin",
+        "@mlightcad/cad-viewer"
+      ],
+      "allowedVersions": "<1.8.0"
     }
   ],
   "composer": {
