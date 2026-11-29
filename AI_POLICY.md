@@ -104,16 +104,16 @@ AI agents must not add `Signed-off-by` tags: only humans can legally certify the
 
 Contributors must ensure AI-generated code contains no material from sources
 incompatible with the license of the repository or app they are contributing to.
-This app is licensed under the [MIT License](LICENSE); bundled third-party
-components keep their own licenses, listed in
-[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). For guidance on license
+This app is licensed under the [GNU Affero General Public License, version 3 or
+later](LICENSE); bundled third-party components keep their own licenses, listed
+in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). For guidance on license
 headers, see
 [HowToApplyALicense.md](https://github.com/nextcloud/server/blob/master/contribute/HowToApplyALicense.md).
 
 The applicable test has three parts: the AI tool's terms must permit open-source
 use of its output; no third-party copyrighted material may be reproduced without
 permission; and any included material must use a license compatible with this
-app's MIT license. Third-party code is still copyrighted even when its license is
+app's AGPL-3.0-or-later license. Third-party code is still copyrighted even when its license is
 compatible, so it may only be included under the terms of that license. If
 generated code appears identical or suspiciously similar to code from an
 incompatible source, it must be removed or replaced with an original

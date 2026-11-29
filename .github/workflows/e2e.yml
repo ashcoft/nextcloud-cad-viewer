@@ -1,7 +1,7 @@
 # Runs the Playwright end-to-end tests against the built frontend bundle.
 #
 # SPDX-FileCopyrightText: 2024 CAD Viewer Contributors
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: AGPL-3.0-or-later
 
 name: E2E tests
 

@@ -7,7 +7,7 @@ declare(strict_types=1);
  *
  * @category Tests
  * @package  OCA\CadViewer\Tests\Unit
- * @license  https://opensource.org/licenses/MIT MIT
+ * @license  https://www.gnu.org/licenses/agpl-3.0.html AGPL-3.0-or-later
  * @link     https://github.com/ashcoft/nextcloud-cad-viewer
  *
  * @covers \OCA\CadViewer\Listener\LoadViewer
