@@ -1,10 +1,8 @@
 workflows:
   test:
-    name: Node tests
+    name: Test
     instance_type: mac_mini_m2
     max_build_duration: 60
-    environment:
-      node: 24
     triggering:
       events:
         - push
@@ -12,16 +10,19 @@ workflows:
       branch_patterns:
         - pattern: main
           include: true
-          source: true
+          source: false
       cancel_previous_builds: true
     cache:
       cache_paths:
-        - $CM_BUILD_DIR/node_modules
+        - $CM_BUILD_DIR/.pnpm-store
     scripts:
       - name: Install dependencies
         script: |
+          set -e
           npm install -g pnpm@12.23.0
+          pnpm config set store-dir "$CM_BUILD_DIR/.pnpm-store"
           pnpm install --frozen-lockfile
       - name: Run tests
         script: |
+          set -e
           pnpm test
