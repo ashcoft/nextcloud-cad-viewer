@@ -5,6 +5,7 @@ workflows:
     max_build_duration: 60
     environment:
       node: 24
+      ubuntu: 24.04
     triggering:
       events:
         - push
@@ -13,6 +14,10 @@ workflows:
         - pattern: main
           include: true
           source: true
+      cancel_previous_builds: true
+    cache:
+      cache_paths:
+        - $CM_BUILD_DIR/node_modules
     scripts:
       - name: Install dependencies
         script: |
