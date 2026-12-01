@@ -1,3 +1,9 @@
+# [2.2.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.1.0...v2.2.0) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** move the mlightcad overrides to 3.16.5 / 1.16.5 ([1394612](https://github.com/ashcoft/nextcloud-cad-viewer/commit/13946120739a4865e4523315eacad56e211b047e))
+
 # [2.1.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.0.0...v2.1.0) (2026-11-29)
 
 ### Bug Fixes
