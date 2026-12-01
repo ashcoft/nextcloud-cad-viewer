@@ -1,3 +1,9 @@
+# [2.3.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.2.0...v2.3.0) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** move the element-plus override to 2.14.9 ([3e4ac06](https://github.com/ashcoft/nextcloud-cad-viewer/commit/3e4ac06fb05771a0530f65777b4a6cd33d6ca163))
+
 # [2.2.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.1.0...v2.2.0) (2026-12-01)
 
 ### Bug Fixes
