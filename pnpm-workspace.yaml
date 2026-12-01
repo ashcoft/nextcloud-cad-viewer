@@ -28,7 +28,7 @@ overrides:
   '@mlightcad/mtext-input-box': '0.3.6'
   '@mlightcad/mtext-renderer': '0.13.7'
   '@mlightcad/ribbon': '0.1.13'
-  'element-plus': '2.14.7'
+  'element-plus': '2.14.9'
   'fast-uri': '^4.2.3'
   # Security: fast-xml-parser <= 5.11.2 scans a stop node's body in O(n^2)
   # when no closing '>' follows (CWE-407, advisory #36). Reached through
