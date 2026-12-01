@@ -55,7 +55,7 @@ overrides:
   'zod': '^4.6.6'
   # Security: dev tooling only. glob <= 14.0.1 and minimatch < 11.0.1 have
   # ReDoS/traversal advisories; both are held at the earliest patched version.
-  'glob': '^14.0.2'
+  'glob': '^15.0.0'
   'minimatch': '^11.0.1'
   'vue': '3.5.45'
   # Security: 11.4.6 was pinned below package.json's own range and carries the
