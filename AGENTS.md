@@ -101,6 +101,31 @@ and by the release job (`composer install --no-dev`) before the app archive is
 built. Committing it only added third-party CI config to this repository, which
 scanners then flagged as if it were ours. Never commit `vendor/`.
 
+### mlightcad dependency management
+
+The `@mlightcad/*` viewer family is version-locked: `cad-viewer` declares the
+plugins, `cad-simple-viewer`, and `three-renderer` as exact peer dependencies.
+Bumping one member without the others breaks the build because webpack cannot
+resolve the renderer.
+
+When bumping `@mlightcad/cad-simple-viewer` (or any ranged mlightcad sibling):
+
+1. Add `@mlightcad/three-renderer` as a direct dependency at the matching
+   major version (e.g. `^1.8.1`).
+2. Bump `@mlightcad/data-model` to the peer range the newer viewer requires
+   (e.g. `^1.16.9`), both in `package.json` and in the
+   `pnpm-workspace.yaml` overrides (workspace overrides win over manifest
+   ranges).
+3. Regenerate `pnpm-lock.yaml` with `pnpm install`.
+4. Update `tests/unit/mlightcadLockstep.spec.ts`: the guard asserts every
+   family member resolves at `cad-viewer`'s version. When `cad-simple-viewer`
+   and `three-renderer` are intentionally at a newer major than `cad-viewer`
+   (no cad-viewer release exists for that major), change the assertion to
+   expect exactly those two names as mismatches.
+5. Verify with `pnpm run build`, `pnpm test`, and `pnpm run lint`.
+6. Never commit build-regenerated `js/*.LICENSE.txt` files; restore them after
+   a build (`git checkout -- js/*.LICENSE.txt`).
+
 ---
 
 ## Testing
