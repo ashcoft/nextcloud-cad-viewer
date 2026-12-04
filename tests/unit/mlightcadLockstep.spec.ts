@@ -93,8 +93,9 @@ describe('mlightcad viewer family', () => {
   it('resolves every member at the version cad-viewer resolves', () => {
     // cad-simple-viewer and three-renderer are intentionally at 1.8.x while
     // cad-viewer stays at 1.7.8 (no 1.8.x release exists).
+    // cad-pdf-plugin (1.8.1) also pulls cad-pdf-core and pdf-renderer at 1.8.x.
     const mismatched = mismatches(family)
-    const names = mismatched.map((m) => m.split(':')[0])
-    expect(names).toEqual(['cad-simple-viewer', 'three-renderer'])
+    const names = mismatched.map((m) => m.split(':')[0]).sort()
+    expect(names).toEqual(['cad-pdf-core', 'cad-pdf-plugin', 'cad-simple-viewer', 'pdf-renderer', 'three-renderer'])
   })
 })
