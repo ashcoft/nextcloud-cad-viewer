@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@mlightcad/cad-agent-plugin": "^1.7.4",
-    "@mlightcad/cad-html-plugin": "1.7.8",
+    "@mlightcad/cad-html-plugin": "1.8.1",
     "@mlightcad/cad-pdf-plugin": "1.8.1",
     "@mlightcad/cad-simple-viewer": "^1.8.1",
     "@mlightcad/cad-svg-plugin": "1.7.8",
