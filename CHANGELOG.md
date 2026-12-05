@@ -1,3 +1,13 @@
+# [2.6.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.5.0...v2.6.0) (2026-12-05)
+
+### Bug Fixes
+
+* require both App Store secrets before publishing ([965045e](https://github.com/ashcoft/nextcloud-cad-viewer/commit/965045ea3d260f2dffcf35db7d0975059798c434))
+
+### Features
+
+* publish releases to the Nextcloud App Store ([81a9175](https://github.com/ashcoft/nextcloud-cad-viewer/commit/81a917519f326b0782d52c5cf733a3e97fc6ca96))
+
 # [2.5.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.4.0...v2.5.0) (2026-12-02)
 
 ### Bug Fixes
