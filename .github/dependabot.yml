@@ -12,6 +12,12 @@ updates:
     commit-message:
       prefix: "chore(deps)"
     groups:
+      # The viewer family must move together: cad-viewer pins the rest as exact
+      # peers, and a lone bump breaks the resolved-family guard in
+      # tests/unit/mlightcadLockstep.spec.ts. renovate.json groups these too.
+      mlightcad-ecosystem:
+        patterns:
+          - "@mlightcad/*"
       vue-dependencies:
         patterns:
           - "vue*"
