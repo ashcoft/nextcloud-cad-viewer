@@ -29,7 +29,7 @@
     "@mlightcad/cad-html-plugin": "1.7.8",
     "@mlightcad/cad-pdf-plugin": "1.8.1",
     "@mlightcad/cad-simple-viewer": "^1.8.1",
-    "@mlightcad/cad-svg-plugin": "1.7.8",
+    "@mlightcad/cad-svg-plugin": "1.8.1",
     "@mlightcad/cad-viewer": "1.7.8",
     "@mlightcad/data-model": "^1.16.9",
     "@mlightcad/libredwg-converter": "3.16.7",
