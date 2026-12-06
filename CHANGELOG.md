@@ -1,3 +1,9 @@
+# [2.8.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.7.0...v2.8.0) (2026-12-06)
+
+### Bug Fixes
+
+* **deps:** update vue-dependencies ([6dbd70d](https://github.com/ashcoft/nextcloud-cad-viewer/commit/6dbd70dfbf3cbf39e811db9d10c4af920c166915))
+
 # [2.7.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.6.0...v2.7.0) (2026-12-06)
 
 ### Bug Fixes
