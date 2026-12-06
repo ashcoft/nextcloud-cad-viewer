@@ -1,3 +1,9 @@
+# [2.7.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.6.0...v2.7.0) (2026-12-06)
+
+### Bug Fixes
+
+* **deps:** keep the html/svg plugins at 1.7.8 and sync overrides ([bcfe08e](https://github.com/ashcoft/nextcloud-cad-viewer/commit/bcfe08e8f8286da1ddfa54ddbf056096d6ef9ce9))
+
 # [2.6.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.5.0...v2.6.0) (2026-12-05)
 
 ### Bug Fixes
