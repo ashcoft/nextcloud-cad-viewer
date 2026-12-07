@@ -183,7 +183,7 @@ settings:
 
 overrides:
   dompurify: 3.5.1
-  brace-expansion@<2.1.2: 5.1.2
+  brace-expansion@<2.1.2: 5.1.4
   '@mlightcad/data-model': 1.16.10
   '@mlightcad/libredwg-converter': 3.16.10
   '@mlightcad/mtext-input-box': 0.3.6
