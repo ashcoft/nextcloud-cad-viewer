@@ -1,3 +1,9 @@
+# [2.9.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.8.0...v2.9.0) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** pair mlightcad 1.8.3 with data-model 1.16.16 ([8865fb2](https://github.com/ashcoft/nextcloud-cad-viewer/commit/8865fb28919b160449e2f93e09267cda315ff386))
+
 # [2.8.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.7.0...v2.8.0) (2026-12-06)
 
 ### Bug Fixes
