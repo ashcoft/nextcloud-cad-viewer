@@ -1,3 +1,9 @@
+# [2.10.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.9.0...v2.10.0) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** update dependency vue-i18n to v11.4.27 ([0b1ff4b](https://github.com/ashcoft/nextcloud-cad-viewer/commit/0b1ff4b9e4cf784526f26e73a80b99f66b315513))
+
 # [2.9.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.8.0...v2.9.0) (2026-12-07)
 
 ### Bug Fixes
