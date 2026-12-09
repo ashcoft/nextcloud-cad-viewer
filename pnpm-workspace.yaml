@@ -23,10 +23,10 @@ overrides:
   # Security: force dompurify >= 3.4.13 to fix XSS via IN_PLACE hook subtree (GHSA / advisory #29)
   'dompurify': '3.5.1'
   'brace-expansion@<2.1.2': '5.1.4'
-  '@mlightcad/data-model': '1.16.16'
+  '@mlightcad/data-model': '1.16.17'
   '@mlightcad/libredwg-converter': '3.16.10'
   '@mlightcad/mtext-input-box': '0.3.6'
-  '@mlightcad/mtext-renderer': '0.13.7'
+  '@mlightcad/mtext-renderer': '0.13.14'
   '@mlightcad/ribbon': '0.1.13'
   'element-plus': '2.14.9'
   'fast-uri': '^4.2.3'
