@@ -1,3 +1,9 @@
+# [2.11.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.10.0...v2.11.0) (2026-12-09)
+
+### Bug Fixes
+
+* **deps:** pin the mlightcad 1.8.4 peer set ([2a2de74](https://github.com/ashcoft/nextcloud-cad-viewer/commit/2a2de7465683a4bcf24237dc7a09d0e1c98e48d0))
+
 # [2.10.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.9.0...v2.10.0) (2026-12-08)
 
 ### Bug Fixes
