@@ -26,6 +26,18 @@ updates:
         patterns:
           - "@babel/*"
           - "babel-*"
+    ignore:
+      # cad-viewer 1.7.8 declares these two plugins as exact peers and no 1.8.x
+      # cad-viewer exists yet, so a lone bump resolves the 1.7.8 viewer against
+      # 1.8.x children: the webpack build fails inside cad-agent-core and the
+      # resolved-family guard in tests/unit/mlightcadLockstep.spec.ts rejects
+      # the mismatch (#1911). renovate.json holds them below 1.8.0 for the same
+      # reason. Remove these two entries when @mlightcad/cad-viewer 1.8.x is
+      # published, then bump the whole family in one pull request.
+      - dependency-name: "@mlightcad/cad-html-plugin"
+        versions: [">=1.8.0"]
+      - dependency-name: "@mlightcad/cad-svg-plugin"
+        versions: [">=1.8.0"]
 
   # Enable version updates for composer
   - package-ecosystem: "composer"
