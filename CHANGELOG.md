@@ -1,3 +1,9 @@
+# [2.13.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.12.0...v2.13.0) (2026-12-10)
+
+### Bug Fixes
+
+* **deps:** sync the vue override to 3.5.47 so the bump takes effect ([f18923b](https://github.com/ashcoft/nextcloud-cad-viewer/commit/f18923b4e1ad040ccfada232872420c3e6548b58))
+
 # [2.12.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.11.0...v2.12.0) (2026-12-10)
 
 ### Bug Fixes
