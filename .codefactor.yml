@@ -1,0 +1,14 @@
+# CodeFactor configuration
+# Keep build output and third-party bundles out of analysis so the
+# grade reflects first-party source.
+exclude_paths:
+  - "js/**"
+  - "vendor-bin/**"
+  - "img/**"
+  - "docs/**"
+  - "wiki/**"
+
+exclude_patterns:
+  - "**/*.min.js"
+  - "**/*.min.css"
+  - "**/*.map"
