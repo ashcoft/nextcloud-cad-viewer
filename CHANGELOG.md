@@ -1,3 +1,9 @@
+# [2.15.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.14.0...v2.15.0) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** align mlightcad overrides with the manifest ([#1954](https://github.com/ashcoft/nextcloud-cad-viewer/issues/1954)) ([e6cc345](https://github.com/ashcoft/nextcloud-cad-viewer/commit/e6cc345846df0de2db0596971a796e0ad9918169))
+
 # [2.14.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.13.0...v2.14.0) (2026-12-11)
 
 ### Bug Fixes

@@ -101,11 +101,14 @@ describe('mlightcad viewer family', () => {
     expect(names).toEqual([
       'cad-agent-core',
       'cad-agent-plugin',
+      'cad-html-core',
+      'cad-html-plugin',
       'cad-llm-plugin',
       'cad-pdf-core',
       'cad-pdf-plugin',
       'cad-script-core',
       'cad-simple-viewer',
+      'cad-svg-plugin',
       'pdf-renderer',
       'three-renderer',
     ])
