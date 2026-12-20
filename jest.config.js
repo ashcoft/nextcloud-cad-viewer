@@ -7,7 +7,9 @@ module.exports = {
     '^.+\\.[jt]sx?$': 'babel-jest',
   },
   transformIgnorePatterns: [
-    'node_modules/(?!(element-plus|@element-plus|@mlightcad|lodash-es)/)',
+    // @nextcloud/initial-state and @nextcloud/l10n ship ESM-only builds; without
+    // transforming them Jest fails with "Must use import to load ES Module".
+    'node_modules/(?!(element-plus|@element-plus|@mlightcad|lodash-es|@nextcloud)/)',
   ],
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/src/$1',
