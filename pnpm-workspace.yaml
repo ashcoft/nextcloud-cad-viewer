@@ -25,7 +25,7 @@ overrides:
   'semver@>=7.0.0 <7.8.6': '7.8.6'
   # Security: force dompurify >= 3.4.13 to fix XSS via IN_PLACE hook subtree (GHSA / advisory #29)
   'dompurify': '3.5.1'
-  'brace-expansion@<2.1.2': '5.1.4'
+  'brace-expansion@<2.1.2': '5.1.6'
   '@mlightcad/data-model': '1.16.18'
   '@mlightcad/libredwg-converter': '3.16.18'
   '@mlightcad/mtext-input-box': '0.3.6'
