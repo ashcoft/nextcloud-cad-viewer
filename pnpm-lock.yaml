@@ -231,7 +231,7 @@ importers:
         version: 1.8.4(@mlightcad/cad-simple-viewer@1.8.8(@mlightcad/data-model@1.16.18)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.187.0))(@mlightcad/three-renderer@1.8.8(@mlightcad/data-model@1.16.18)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.187.0))(@velipso/polybool@1.1.1)(three@0.187.0))(lodash-es@4.18.1)(three@0.187.0))(@mlightcad/data-model@1.16.18)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.187.0))
       '@mlightcad/cad-viewer':
         specifier: 1.7.8
-        version: 1.7.8(7be499ab6b20724be164511a81266ea2)
+        version: 1.7.8(917ac70f19177f00b93efcf3757a4a1e)
       '@mlightcad/data-model':
         specifier: 1.16.18
         version: 1.16.18
@@ -270,7 +270,7 @@ importers:
         version: 3.5.47(@typescript/typescript6@6.0.2)
       vue-i18n:
         specifier: ^11.4.16
-        version: 11.5.0(vue@3.5.47(@typescript/typescript6@6.0.2))
+        version: 11.5.1(vue@3.5.47(@typescript/typescript6@6.0.2))
     devDependencies:
       '@babel/core':
         specifier: ^8.0.0
@@ -1361,20 +1361,20 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@intlify/core-base@11.5.0':
-    resolution: {integrity: sha512-c1Z4BVkS1Hd8rmm0TQxpzJ5gn/h4ast1OUD4Va2VRFxsZuqbmoTWu4wpDPO9lTlu0FB2HZj8S3jLiBFXJdbSfw==}
+  '@intlify/core-base@11.5.1':
+    resolution: {integrity: sha512-RYxE+PpTAD1PLc0VK3fiN3/ujW6r5HR25YhlOoWrKLEa5CjjK4Z7vwO/DuB1sAWEkAjaAR7pxPMzJYgdjGKw0w==}
     engines: {node: '>= 22'}
 
-  '@intlify/devtools-types@11.5.0':
-    resolution: {integrity: sha512-cgT3Q3wTxdy0beSVHYRhjxuTmDpeIK4/Ze97gjrO/jnuCf4Nug6s+O3uSaRmK3H9wyiT0H/4dB7lvLT4+hH8iQ==}
+  '@intlify/devtools-types@11.5.1':
+    resolution: {integrity: sha512-A6U/cvLhO6tBqSET1bHbtTdlwyhpf/kE0jvJlNjVCgKM73jc/ahDRqQ9afp43kn8h6A/OxgaLolUGwyxtZi8QQ==}
     engines: {node: '>= 22'}
 
-  '@intlify/message-compiler@11.5.0':
-    resolution: {integrity: sha512-4twRorzQKNewUHJr22yi7vLtCjkZbvor1b0IWUMySXSKoBC6Ias6bpOOQi+O47xJb/r6ttkTwRLOGNXsFXUhZQ==}
+  '@intlify/message-compiler@11.5.1':
+    resolution: {integrity: sha512-wANJTA3u7N6x4/t8kPZimaJbUX+up2cLdEBgO8rooeSS/P5lEFHWZOLMar2KcWNsM6LJJrF0qDATeNBGhknJOg==}
     engines: {node: '>= 22'}
 
-  '@intlify/shared@11.5.0':
-    resolution: {integrity: sha512-06XVVVifoDrIN6lm8UEkQTOp6sxnK017MDi93co/YYaYKsbslFtecNtc22nYNbtV+t6nAgcOtQ831SB1RL7vrQ==}
+  '@intlify/shared@11.5.1':
+    resolution: {integrity: sha512-jJcIxThD+jsxOdAxNDrcoItEch5uSuWizGHsr2vmLFPgV0p1eejxcS+HrYFV5tIHIC+AVULqiugeWGAGXPJXww==}
     engines: {node: '>= 22'}
 
   '@isaacs/nonrecursive-glob-match@1.1.0':
@@ -5512,8 +5512,8 @@ packages:
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
 
-  vue-i18n@11.5.0:
-    resolution: {integrity: sha512-54oie/dLwea8jX4Ojl9FyMsaW5/E9Mp4OcdXZhLemlLOdD1Min7N71HpR8reH3vklSsC5eZ3EZdLUdmK1GtVXQ==}
+  vue-i18n@11.5.1:
+    resolution: {integrity: sha512-4DGBAF1spbL9AZGNjkb+pyOIDWy+HpXul622NIA7t2UmK2NtAkUe0RhknfAZu45G8Rqr37Fmo/7dul4zBysT0A==}
     engines: {node: '>= 22'}
     peerDependencies:
       vue: 3.5.47
@@ -6913,23 +6913,23 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@intlify/core-base@11.5.0':
+  '@intlify/core-base@11.5.1':
     dependencies:
-      '@intlify/devtools-types': 11.5.0
-      '@intlify/message-compiler': 11.5.0
-      '@intlify/shared': 11.5.0
+      '@intlify/devtools-types': 11.5.1
+      '@intlify/message-compiler': 11.5.1
+      '@intlify/shared': 11.5.1
 
-  '@intlify/devtools-types@11.5.0':
+  '@intlify/devtools-types@11.5.1':
     dependencies:
-      '@intlify/core-base': 11.5.0
-      '@intlify/shared': 11.5.0
+      '@intlify/core-base': 11.5.1
+      '@intlify/shared': 11.5.1
 
-  '@intlify/message-compiler@11.5.0':
+  '@intlify/message-compiler@11.5.1':
     dependencies:
-      '@intlify/shared': 11.5.0
+      '@intlify/shared': 11.5.1
       source-map-js: 1.2.2
 
-  '@intlify/shared@11.5.0': {}
+  '@intlify/shared@11.5.1': {}
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
@@ -7298,7 +7298,7 @@ snapshots:
       '@mlightcad/mtext-parser': 1.5.8
       '@mlightcad/mtext-renderer': 0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.187.0)
 
-  '@mlightcad/cad-viewer@1.7.8(7be499ab6b20724be164511a81266ea2)':
+  '@mlightcad/cad-viewer@1.7.8(917ac70f19177f00b93efcf3757a4a1e)':
     dependencies:
       '@mlightcad/cad-simple-viewer': 1.8.8(@mlightcad/data-model@1.16.18)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.187.0))(@mlightcad/three-renderer@1.8.8(@mlightcad/data-model@1.16.18)(@mlightcad/mtext-parser@1.5.8)(@mlightcad/mtext-renderer@0.13.14(@mlightcad/mtext-parser@1.5.8)(three@0.187.0))(@velipso/polybool@1.1.1)(three@0.187.0))(lodash-es@4.18.1)(three@0.187.0)
       '@mlightcad/data-model': 1.16.18
@@ -7308,7 +7308,7 @@ snapshots:
       lodash-es: 4.18.1
       three: 0.187.0
       vue: 3.5.47(@typescript/typescript6@6.0.2)
-      vue-i18n: 11.5.0(vue@3.5.47(@typescript/typescript6@6.0.2))
+      vue-i18n: 11.5.1(vue@3.5.47(@typescript/typescript6@6.0.2))
     optionalDependencies:
       '@mlightcad/cad-agent-core': 1.8.4(fdf0c078ebba806368620a29bb677de7)
       '@mlightcad/cad-agent-plugin': 1.8.4(c746bd3072430fecc159d73572155ff7)
@@ -11377,11 +11377,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vue-i18n@11.5.0(vue@3.5.47(@typescript/typescript6@6.0.2)):
+  vue-i18n@11.5.1(vue@3.5.47(@typescript/typescript6@6.0.2)):
     dependencies:
-      '@intlify/core-base': 11.5.0
-      '@intlify/devtools-types': 11.5.0
-      '@intlify/shared': 11.5.0
+      '@intlify/core-base': 11.5.1
+      '@intlify/devtools-types': 11.5.1
+      '@intlify/shared': 11.5.1
       '@vue/devtools-api': 6.6.4
       vue: 3.5.47(@typescript/typescript6@6.0.2)
 
