@@ -84,7 +84,7 @@
     "vue-eslint-parser": "^10.4.1",
     "vue-loader": "^17.4.2",
     "vue-tsc": "^3.3.8",
-    "webpack": "^5.110.2",
+    "webpack": "^5.114.1",
     "webpack-cli": "^7.0.3",
     "nx": "24.1.1"
   },
