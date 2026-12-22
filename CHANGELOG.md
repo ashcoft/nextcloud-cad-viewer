@@ -1,3 +1,18 @@
+# [2.19.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.18.0...v2.19.0) (2026-12-22)
+
+### Bug Fixes
+
+* **ci:** restore the version comment on the setup-php pins ([c364a76](https://github.com/ashcoft/nextcloud-cad-viewer/commit/c364a76da86329c9f46f65e6b974036a685d96ee)), closes [#2003](https://github.com/ashcoft/nextcloud-cad-viewer/issues/2003)
+* **deps:** lift the mlightcad overrides to the versions package.json asks for ([938941a](https://github.com/ashcoft/nextcloud-cad-viewer/commit/938941aac57c2644b68ba3a70105f3873027dca9))
+
+# [2.18.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.17.0...v2.18.0) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update vue-dependencies ([fb78d50](https://github.com/ashcoft/nextcloud-cad-viewer/commit/fb78d505deb3dcddbf2ab840b8e34237ef29088f))
+* **test:** cover pnpm virtual-store paths in the jest transform allowlist ([b05f479](https://github.com/ashcoft/nextcloud-cad-viewer/commit/b05f47976db07ceadff6ca59947314b800af5e8c))
+* **test:** transform [@nextcloud](https://github.com/nextcloud) ESM packages in jest ([2d52ba4](https://github.com/ashcoft/nextcloud-cad-viewer/commit/2d52ba4ca93896af4868b054576c16a804e0c6cc))
+
 # [2.17.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.16.0...v2.17.0) (2026-12-20)
 
 ### Bug Fixes
