@@ -20,6 +20,7 @@ module.exports = {
     '^element-plus$': '<rootDir>/tests/__mocks__/element-plus.js',
     '^element-plus/dist/index.css$': 'jest-transform-stub',
     '^@nextcloud/router$': '<rootDir>/tests/__mocks__/@nextcloud/router.js',
+    '^@nextcloud/l10n$': '<rootDir>/tests/__mocks__/@nextcloud/l10n.js',
     '^@nextcloud/files$': '<rootDir>/tests/__mocks__/@nextcloud/files.js',
     '^@nextcloud/axios$': '<rootDir>/tests/__mocks__/@nextcloud/axios.js',
   },
