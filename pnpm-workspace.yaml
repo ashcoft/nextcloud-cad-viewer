@@ -21,7 +21,7 @@ minimumReleaseAge: 0
 # Version overrides for Nextcloud 33+ compatibility with mlightcad packages
 overrides:
   # CVE-2026-137201: ReDoS in range parsing (fixed in 6.3.2 / 7.8.6)
-  'semver@>=6.0.0 <6.3.2': '6.3.2'
+  'semver@>=6.0.0 <6.3.2': '7.8.6'
   'semver@>=7.0.0 <7.8.6': '7.8.6'
   # Security: force dompurify >= 3.4.13 to fix XSS via IN_PLACE hook subtree (GHSA / advisory #29)
   'dompurify': '3.5.2'
