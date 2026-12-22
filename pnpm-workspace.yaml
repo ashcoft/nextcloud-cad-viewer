@@ -21,13 +21,13 @@ minimumReleaseAge: 0
 # Version overrides for Nextcloud 33+ compatibility with mlightcad packages
 overrides:
   # CVE-2026-137201: ReDoS in range parsing (fixed in 6.3.2 / 7.8.6)
-  'semver@>=6.0.0 <6.3.2': '6.3.2'
+  'semver@>=6.0.0 <6.3.2': '7.8.6'
   'semver@>=7.0.0 <7.8.6': '7.8.6'
   # Security: force dompurify >= 3.4.13 to fix XSS via IN_PLACE hook subtree (GHSA / advisory #29)
-  'dompurify': '3.5.1'
-  'brace-expansion@<2.1.2': '5.1.4'
-  '@mlightcad/data-model': '1.16.18'
-  '@mlightcad/libredwg-converter': '3.16.18'
+  'dompurify': '3.5.2'
+  'brace-expansion@<2.1.2': '5.1.6'
+  '@mlightcad/data-model': '1.16.26'
+  '@mlightcad/libredwg-converter': '3.16.26'
   '@mlightcad/mtext-input-box': '0.3.6'
   '@mlightcad/mtext-renderer': '0.13.14'
   '@mlightcad/ribbon': '0.1.13'
@@ -64,7 +64,7 @@ overrides:
   # Security: 11.4.6 was pinned below package.json's own range and carries the
   # escapeParameter XSS advisories (patched in 11.4.14)
   'vue-i18n': '^11.4.16'
-  '@ai-sdk/provider-utils': '5.0.92'
+  '@ai-sdk/provider-utils': '5.0.98'
   # Security: force nanoid >= 3.3.18 to fix infinite loop in customAlphabet/
   # customRandom when size is 0 (DoS via unvalidated attacker-controlled size, advisory #30)
   'nanoid': '6.0.2'

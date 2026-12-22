@@ -5,7 +5,7 @@ version: 2.1
 jobs:
   node:
     docker:
-      - image: cimg/node:26.14.0
+      - image: cimg/node:26.15.1
     steps:
       - checkout
       - run:

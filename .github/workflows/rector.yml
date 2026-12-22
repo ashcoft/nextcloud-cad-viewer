@@ -17,13 +17,14 @@ on:
     # At 14:30 on Sundays
     - cron: '30 14 * * 0'
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
 
     name: rector-apply
 
@@ -61,7 +62,7 @@ jobs:
         run: rm -rf vendor-bin/nextcloud-ocp/vendor
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: 'refactor: Apply rector changes'
