@@ -17,13 +17,14 @@ on:
     # At 14:30 on Sundays
     - cron: '30 14 * * 0'
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
 
     name: rector-apply
 

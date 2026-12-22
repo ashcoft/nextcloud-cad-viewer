@@ -7,7 +7,11 @@ module.exports = {
     '^.+\\.[jt]sx?$': 'babel-jest',
   },
   transformIgnorePatterns: [
-    'node_modules/(?!(element-plus|@element-plus|@mlightcad|lodash-es)/)',
+    // @nextcloud/initial-state and @nextcloud/l10n ship ESM-only builds; without
+    // transforming them Jest fails with "Must use import to load ES Module".
+    // pnpm resolves them through node_modules/.pnpm/<pkg>/node_modules/<pkg>, so
+    // the exception has to cover that virtual-store prefix as well.
+    String.raw`node_modules/(?!(?:\.pnpm/[^/]+/node_modules/)?(element-plus|@element-plus|@mlightcad|lodash-es|@nextcloud)/)`,
   ],
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/src/$1',
