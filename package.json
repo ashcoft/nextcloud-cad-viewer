@@ -1,6 +1,6 @@
 {
   "name": "nextcloud-cad-viewer",
-  "version": "2.17.0",
+  "version": "2.19.0",
   "private": true,
   "description": "Nextcloud app for DWG/DXF viewer integration",
   "packageManager": "pnpm@12.30.1",
@@ -31,8 +31,8 @@
     "@mlightcad/cad-simple-viewer": "^1.8.4",
     "@mlightcad/cad-svg-plugin": "1.8.8",
     "@mlightcad/cad-viewer": "1.7.8",
-    "@mlightcad/data-model": "^1.16.26",
-    "@mlightcad/libredwg-converter": "3.16.26",
+    "@mlightcad/data-model": "^1.16.27",
+    "@mlightcad/libredwg-converter": "3.16.27",
     "@mlightcad/mtext-parser": "1.5.8",
     "@mlightcad/three-renderer": "^1.8.4",
     "@nextcloud/axios": "^2.0.0",
