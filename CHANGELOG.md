@@ -1,3 +1,10 @@
+# [2.20.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.19.0...v2.20.0) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency @nextcloud/l10n to v4 ([9dacc15](https://github.com/ashcoft/nextcloud-cad-viewer/commit/9dacc151554da6cd30e45bda423dc240accb7352))
+* **test:** mock @nextcloud/l10n for the ESM-only 4.x release ([dbc1c13](https://github.com/ashcoft/nextcloud-cad-viewer/commit/dbc1c1370d006b9864454b93e61fa57966564456))
+
 # [2.19.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.18.0...v2.19.0) (2026-12-22)
 
 ### Bug Fixes
