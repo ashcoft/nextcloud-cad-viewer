@@ -16,14 +16,15 @@ on:
   schedule:
     - cron: "5 2 * * 0"
 
-permissions:
-  contents: write
-  pull-requests: write
-  issues: write
+permissions: {}
 
 jobs:
   update-nextcloud-ocp:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
 
     strategy:
       fail-fast: false

@@ -43,9 +43,7 @@ on:
         required: false
         type: string
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 concurrency:
   group: openapi-${{ github.head_ref || github.run_id }}
@@ -54,6 +52,9 @@ concurrency:
 jobs:
   openapi:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
 
     if: ${{ github.repository_owner != 'nextcloud-gmbh' }}
 
