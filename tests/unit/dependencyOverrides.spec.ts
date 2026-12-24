@@ -17,6 +17,7 @@
  */
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { atLeast, declaredFloor, resolvedVersions } from './support/versionFloor'
 
 const FLOORS: { name: string; patched: string }[] = [
   { name: 'postcss-selector-parser', patched: '7.2.1' },
@@ -27,33 +28,15 @@ const FLOORS: { name: string; patched: string }[] = [
 const workspaceSource = readFileSync(resolve(__dirname, '../../pnpm-workspace.yaml'), 'utf8')
 const lockfileSource = readFileSync(resolve(__dirname, '../../pnpm-lock.yaml'), 'utf8')
 
-/** Compares dot-separated numeric versions, ignoring any prerelease suffix. */
-function atLeast(version: string, floor: string): boolean {
-  const actual = version.split('-')[0].split('.').map(Number)
-  const required = floor.split('-')[0].split('.').map(Number)
-  for (let i = 0; i < 3; i += 1) {
-    if ((actual[i] ?? 0) !== (required[i] ?? 0)) {
-      return (actual[i] ?? 0) > (required[i] ?? 0)
-    }
-  }
-  return true
-}
-
-function resolvedVersions(name: string): string[] {
-  const pattern = new RegExp(`^\\s+${name}@(\\d+\\.\\d+\\.\\d+)(?:\\(|:)`, 'gm')
-  return [...lockfileSource.matchAll(pattern)].map(match => match[1])
-}
-
 describe('patched dependency overrides', () => {
   it.each(FLOORS)('$name pins a floor at or above the patched version', ({ name, patched }) => {
-    const match = workspaceSource.match(new RegExp(`^\\s+'${name}':\\s*'([^']+)'`, 'm'))
-    expect(match).not.toBeNull()
-    const floor = match![1].replace(/^[\^~>=]+/, '')
-    expect(atLeast(floor, patched)).toBe(true)
+    const floor = declaredFloor(workspaceSource, name)
+    expect(floor).not.toBeNull()
+    expect(atLeast(floor!, patched)).toBe(true)
   })
 
   it.each(FLOORS)('$name resolves at or above the patched version', ({ name, patched }) => {
-    const versions = resolvedVersions(name)
+    const versions = resolvedVersions(lockfileSource, name)
     expect(versions.length).toBeGreaterThan(0)
     versions.forEach(version => expect(atLeast(version, patched)).toBe(true))
   })
