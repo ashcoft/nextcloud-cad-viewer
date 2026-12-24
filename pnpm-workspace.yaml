@@ -68,3 +68,5 @@ overrides:
   # Security: force nanoid >= 3.3.18 to fix infinite loop in customAlphabet/
   # customRandom when size is 0 (DoS via unvalidated attacker-controlled size, advisory #30)
   'nanoid': '6.0.2'
+  postcss-selector-parser: 7.1.8
+  domutils: 4.1.0
