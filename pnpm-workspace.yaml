@@ -68,3 +68,12 @@ overrides:
   # Security: force nanoid >= 3.3.18 to fix infinite loop in customAlphabet/
   # customRandom when size is 0 (DoS via unvalidated attacker-controlled size, advisory #30)
   'nanoid': '6.0.2'
+  # Security: the parser < 7.1.8 has quadratic selector parsing (GHSA-67xj-gfww-g738);
+  # stylelint 18.2 declares ^7.2.1, so pin the patched line it accepts.
+  'postcss-selector-parser': '^7.2.1'
+  # Security: domutils <= 4.0.2 has quadratic/stack-overflow advisories on deeply
+  # nested documents; 4.1.x is the patched line.
+  'domutils': '^4.1.2'
+  # Security: webdav 5.12.0 is flagged "critical vulnerabilities, upgrade to at
+  # least 5.12.1"; it reaches the runtime through @nextcloud/files.
+  'webdav': '^5.12.1'
