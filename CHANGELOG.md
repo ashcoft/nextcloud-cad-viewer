@@ -1,3 +1,11 @@
+# [2.22.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.21.0...v2.22.0) (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** give the 1.9.0 mlightcad plugins the peers they declare ([b0e26ed](https://github.com/ashcoft/nextcloud-cad-viewer/commit/b0e26ed87211bc6ffe04d8fe350ba351b8d51bd5))
+* **deps:** lift the mlightcad overrides to the versions package.json asks for ([dc90e5b](https://github.com/ashcoft/nextcloud-cad-viewer/commit/dc90e5b830d987b8852d943dd1e73017431f7c92))
+* **deps:** pin the patched parser, domutils and webdav lines ([2f12101](https://github.com/ashcoft/nextcloud-cad-viewer/commit/2f12101b1400cace047e83278f2c517864b80674))
+
 # [2.21.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.20.0...v2.21.0) (2026-12-24)
 
 ### Bug Fixes
