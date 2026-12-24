@@ -9,7 +9,7 @@ Scanned 2026-12-24T07:38:01Z by the secstack pipeline (Trivy · Gitleaks · Semg
 | Severity | HIGH: 1, LOW: 1, MEDIUM: 19 |
 | Known exploited (CISA KEV) | 0 |
 | Past SLA | 0 |
-| Fixes in this pull request | 2 |
+| Fixes in this pull request | 3 |
 
 ## Top risks
 
@@ -17,7 +17,7 @@ Ranked by the risk engine (CVSS × EPSS × reachability × asset criticality; KE
 
 | Risk | Severity | Finding | Where | Reachability | EPSS | KEV | SLA |
 |---|---|---|---|---|---|---|---|
-| 12 (low) | LOW | [mitigated] Using variable interpolation `${{...}}` in `actions/github-script`: every interpolation in the flagged step is wrapped in `toJSON(...)`, the job is disabled on forks and gated by `check-actor-permission` with `write`, so the injection path is closed. This would allow them to steal secrets and code. `github` context data can have arbitrary user input and should be treated as untrusted. Instead, use an intermediate environment variable with `env:` to store the data and use the environment variable in the `run:` script. Be sure to use double-quotes the environment variable, like this: "$ENVVAR". (`yaml.github-actions.security.github-script-injection.github-script-injection`) | .github/workflows/command-openapi.yml:116 | likely reachable | n/a |  | 2027-01-23 |
+| 12 (low) | LOW | [mitigated, pre-existing, out of scope] Using variable interpolation `${{...}}` in `actions/github-script`: every interpolation in the flagged step is wrapped in `toJSON(...)`, the job is disabled on forks and gated by `check-actor-permission` with `write`, so the injection path is closed. This would allow them to steal secrets and code. `github` context data can have arbitrary user input and should be treated as untrusted. Instead, use an intermediate environment variable with `env:` to store the data and use the environment variable in the `run:` script. Be sure to use double-quotes the environment variable, like this: "$ENVVAR". (`yaml.github-actions.security.github-script-injection.github-script-injection`) | .github/workflows/command-openapi.yml:116 | likely reachable | n/a |  | 2027-01-23 |
 | 55 (medium) | MEDIUM | This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown (`package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown`) | .github/dependabot.yml:4 | likely reachable | n/a |  | 2027-03-24 |
 | 55 (medium) | MEDIUM | This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown (`package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown`) | .github/dependabot.yml:31 | likely reachable | n/a |  | 2027-03-24 |
 | 55 (medium) | MEDIUM | This Dependabot configuration does not set a cooldown period. Newly published packages can be malicious or unstable. Add a `cooldown` block with `default-days: 7` to each `package-ecosystem` entry under `updates` to wait 7 days before proposing updates to newly published package versions. Reference: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file#cooldown (`package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown`) | .github/dependabot.yml:43 | likely reachable | n/a |  | 2027-03-24 |
@@ -47,8 +47,8 @@ One fix closes every finding in a cluster.
 
 | Severity | Risk | Advisory | Package | Installed | Fixed | File | KEV | EPSS | Triage |
 |---|---|---|---|---|---|---|---|---|---|
-| MEDIUM | 21 | CVE-2026-144684 | postcss-selector-parser | 7.1.6 | 7.1.8 | pnpm-lock.yaml |  | 0.011 | open |
-| MEDIUM | 18.8 | CVE-2026-145168 | domutils | 3.2.2 | 4.1.0 | pnpm-lock.yaml |  | 0.010 | open |
+| MEDIUM | 21 | CVE-2026-144684 | postcss-selector-parser | 7.1.6 | 7.1.8 | pnpm-lock.yaml |  | 0.011 | fixed (resolves 7.2.1) |
+| MEDIUM | 18.8 | CVE-2026-145168 | domutils | 3.2.2 | 4.1.0 | pnpm-lock.yaml |  | 0.010 | fixed (resolves 4.1.2) |
 
 ## SAST (Semgrep)
 
@@ -109,8 +109,9 @@ Applied in this pull request where marked automatic.
 | code | renovate.json | verify the data flow, then patch the sink or add the guard | manual |
 | code | renovate.json | verify the data flow, then patch the sink or add the guard | manual |
 | code | renovate.json | verify the data flow, then patch the sink or add the guard | manual |
-| dependency | postcss-selector-parser | 7.1.6 → 7.1.8 | automatic |
-| dependency | domutils | 3.2.2 → 4.1.0 | automatic |
+| dependency | postcss-selector-parser | 7.1.6 → 7.2.1 (`^7.2.1`; clears the 7.1.8 floor and stylelint's own ^7.2.1) | automatic |
+| dependency | domutils | 3.2.2 → 4.1.2 (`^4.1.2`) | automatic |
+| dependency | webdav | 5.12.0 → 5.12.1 (`^5.12.1`; runtime path `@nextcloud/files` → `webdav`) | automatic |
 
 ## Scanner status
 
