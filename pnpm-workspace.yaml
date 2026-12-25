@@ -77,3 +77,4 @@ overrides:
   # Security: webdav 5.12.0 is flagged "critical vulnerabilities, upgrade to at
   # least 5.12.1"; it reaches the runtime through @nextcloud/files.
   'webdav': '^5.12.1'
+  postcss-selector-parser: 7.1.8
