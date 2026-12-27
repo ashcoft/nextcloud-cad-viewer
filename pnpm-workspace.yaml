@@ -44,7 +44,7 @@ overrides:
   # info-disclosure advisories reported by the dependency scanner)
   'undici': '^8.12.2'
   # Security: force axios >= 1.20.0 (prototype pollution / SSRF advisories)
-  'axios': '^1.20.0'
+  'axios': '^1.22.0'
   # Security: axios pulls follow-redirects, whose 1.16.0 has credential-leak
   # advisories patched in 1.16.2
   'follow-redirects': '^1.16.2'
@@ -77,4 +77,3 @@ overrides:
   # Security: webdav 5.12.0 is flagged "critical vulnerabilities, upgrade to at
   # least 5.12.1"; it reaches the runtime through @nextcloud/files.
   'webdav': '^5.12.1'
-  axios: 1.22.0
