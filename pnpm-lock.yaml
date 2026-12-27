@@ -198,7 +198,7 @@ overrides:
   postcss: ^8.5.23
   three: 0.187.0
   undici: ^8.12.2
-  axios: ^1.20.0
+  axios: ^1.22.0
   follow-redirects: ^1.16.2
   handlebars: ^4.7.10
   source-map-js: ^1.2.2
@@ -2874,7 +2874,7 @@ packages:
     resolution: {integrity: sha512-aR99oXhpEDGo0UuAlYcn2iGRds30k366Zfa05XWScR9QaQD4JYiP3/1Qt1u7YlefUOK+cn0CcwoL1oefavQUlQ==}
     deprecated: axios-retry is no longer maintained. See https://github.com/softonic/axios-retry for alternatives.
     peerDependencies:
-      axios: ^1.20.0
+      axios: ^1.22.0
 
   axios@1.23.0:
     resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
