@@ -80,7 +80,7 @@
     "stylelint-config-standard-vue": "^2.0.0",
     "ts-loader": "^10.0.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.79.0",
     "vue-eslint-parser": "^10.4.1",
     "vue-loader": "^17.4.2",
     "vue-tsc": "^3.3.8",
