@@ -56,10 +56,13 @@ overrides:
   # Security: zod < 4.6.6 can exhaust memory on oversized collections.
   # `ai@5` accepts `^3.25.76 || ^4.1.8`, so the v4 line is supported.
   'zod': '^4.6.6'
-  # Security: dev tooling only. glob <= 14.0.1 and minimatch < 11.0.1 have
-  # ReDoS/traversal advisories; both are held at the earliest patched version.
-  'glob': '^15.0.0'
-  'minimatch': '^11.0.1'
+  # Security: dev tooling only. glob < 15.0.14 (GHSA-w4g8-mp59-hhc3) and
+  # minimatch < 11.0.25 (GHSA-p9q2-3w37-w9wr) carry ReDoS/traversal advisories;
+  # both are held at the latest patched release.
+  'glob': '^15.0.20'
+  'minimatch': '^11.0.31'
+  '@isaacs/nonrecursive-glob-match': '^1.1.14'
+  'ws': '^8.23.4'
   'vue': '3.5.47'
   # Security: 11.4.6 was pinned below package.json's own range and carries the
   # escapeParameter XSS advisories (patched in 11.4.14)
