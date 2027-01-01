@@ -1,3 +1,9 @@
+# [2.23.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.22.0...v2.23.0) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** raise glob, minimatch, glob-match and ws pins ([#2119](https://github.com/ashcoft/nextcloud-cad-viewer/issues/2119)) ([16535f9](https://github.com/ashcoft/nextcloud-cad-viewer/commit/16535f99fb569ba8130e2b35101cf67e3bc62f87))
+
 # [2.22.0](https://github.com/ashcoft/nextcloud-cad-viewer/compare/v2.21.0...v2.22.0) (2026-12-24)
 
 ### Bug Fixes
