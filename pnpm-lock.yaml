@@ -378,7 +378,7 @@ importers:
         version: 2.0.0(postcss-html@2.0.1(postcss@8.5.26))(stylelint-config-html@2.0.0(postcss-html@2.0.1(postcss@8.5.26))(stylelint@18.3.0))(stylelint-config-recommended-vue@2.0.0(postcss-html@2.0.1(postcss@8.5.26))(stylelint-config-html@2.0.0(postcss-html@2.0.1(postcss@8.5.26))(stylelint@18.3.0))(stylelint-config-recommended@19.0.0(stylelint@18.3.0))(stylelint@18.3.0))(stylelint-config-standard@41.1.0(stylelint@18.3.0))(stylelint@18.3.0)
       ts-loader:
         specifier: ^10.0.0
-        version: 10.0.1(@typescript/typescript6@6.0.2)(webpack@5.114.5)
+        version: 10.0.2(@typescript/typescript6@6.0.2)(webpack@5.114.5)
       typescript:
         specifier: npm:@typescript/typescript6@^6.0.2
         version: '@typescript/typescript6@6.0.2'
@@ -5335,8 +5335,8 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4'
 
-  ts-loader@10.0.1:
-    resolution: {integrity: sha512-AnHEDOAE/bSUDAzfgSC9N430J27Zp0EQy2mn/3TPhzWKhmMn+RJrkvzJMLKTi0MtPFEU8QavvBxsdX+WPh4eHQ==}
+  ts-loader@10.0.2:
+    resolution: {integrity: sha512-NvmmvleA80rcPS7a+T3a+Yn7yEPk3/V+9J35D/+kVMH9Hf67Ag4AwhlurZ0bMFZPisS1LmWkjMVJmHjop5rWyg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       loader-utils: '*'
@@ -11166,7 +11166,7 @@ snapshots:
     dependencies:
       typescript: '@typescript/typescript6@6.0.2'
 
-  ts-loader@10.0.1(@typescript/typescript6@6.0.2)(webpack@5.114.5):
+  ts-loader@10.0.2(@typescript/typescript6@6.0.2)(webpack@5.114.5):
     dependencies:
       picocolors: 1.1.1
       picomatch: 4.0.7
